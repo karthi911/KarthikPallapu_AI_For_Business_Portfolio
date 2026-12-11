@@ -8,6 +8,8 @@ Skills I developed include data preprocessing, exploratory data analysis, featur
 <br>
 These projects prepare me for real-world machine learning tasks because they cover the full workflow: defining a problem, preparing data, selecting a suitable model, evaluating performance, and communicating findings to stakeholders. They also taught me that a successful AI solution is not only about accuracy, but also about reliability, transparency, and usefulness for decision-making.<br>
 <br>
+Projects I especially want to highlight are Classification, Support Vector Machines, and Decision Trees for comparing supervised learning approaches, and Artificial Neural Networks and Natural Language Processing for applying more advanced AI methods to complex data and text. Together, these projects show my progression from core machine learning concepts to practical, business-focused AI solutions.<br>
+<br>
 AI Statement<br>
 I used generative AI as a learning and productivity tool while completing these projects. I used it to clarify concepts, review code, troubleshoot errors, improve documentation, and organize my portfolio. I reviewed and tested the outputs, made my own decisions about model selection and interpretation, and ensured that the final work reflects my understanding of the material.<br>
 <br>
